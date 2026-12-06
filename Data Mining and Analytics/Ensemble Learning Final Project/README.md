@@ -4,7 +4,7 @@ The goal of this final project assignment is to present original work in applyin
 Title: Predicting students at risk of depression 
 
 
-Potential dataset: https://www.kaggle.com/datasets/zubairdhuddi/student-dataset 
+Dataset: https://www.kaggle.com/datasets/zubairdhuddi/student-dataset 
 
 Summary of Project: 
 Flagging students at risk of depression based on a combination of factors in order to identify which students need extra support. 
